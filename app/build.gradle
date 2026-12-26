@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ua.fiber.guide'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'ua.fiber.guide'
+        minSdk 24
+        targetSdk 35
+        versionCode 4
+        versionName '1.3'
+    }
+}
